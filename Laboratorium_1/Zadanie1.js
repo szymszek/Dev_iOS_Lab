@@ -9,10 +9,10 @@ const user = {
 
 console.log(user.firstName + ' ' + user.lastName); 
 
-console.log(`${user.firstName} studiuje ${user.fieldOfStudy} a jego miejscem urodzenia są ${user.city}.`);
+console.log(`${user.firstName} studiuje ${user.fieldOfStudy}, a jego miejscem urodzenia jest ${user.city} + .`);
 
 if(user.age >= 18){
-    console.log(user.firstName + ' Jest pełnoletni ma dokładnie: ' + user.age + ' lat');
+    console.log(user.firstName + ' jest pełnoletni ma dokładnie: ' + user.age + ' lat');
 }
     else{
         console.log(user.firstName + 'Jest niepełnoletni! Poszukaj jego rodziców!');
